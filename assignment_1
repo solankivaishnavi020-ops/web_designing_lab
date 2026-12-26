@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Course Curriculum</title>
+</head>
+<body>
+
+<h1>Course Curriculum</h1>
+
+<h2>Introduction</h2>
+<p>Welcome to the Course Curriculum.</p>
+
+<h2>Semester 1 Subjects</h2>
+<ol>
+<li>Mathematics</li>
+<li>Computer Fundamentals</li>
+<li>Programming in C</li>
+<li>Electronics</li>
+</ol>
+
+<h2>Programming Languages</h2>
+<ul>
+<li>C</li>
+<li>Java</li>
+<li>Python</li>
+<li>JavaScript</li>
+</ul>
+
+<h2>Course Description</h2>
+<dl>
+<dt><b>C Programming</b></dt>
+<dd>Learn basics of C language.</dd>
+<dt><b>Java</b></dt>
+<dd>Learn object oriented programming.</dd>
+</dl>
+
+<h2>Course Modules</h2>
+<ol>
+<li>Module 1
+<ul>
+<li>Introduction</li>
+<li>History</li>
+</ul>
+</li>
+<li>Module 2
+<ul>
+<li>Programming</li>
+<li>Variables</li>
+</ul>
+</li>
+</ol>
+
+<p><b>HTML</b> <i>CSS</i> <u>JavaScript</u></p>
+<p>Copyright &copy; 2026</p>
+
+</body>
+</html>
