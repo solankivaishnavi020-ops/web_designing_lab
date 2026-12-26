@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Global Daily News</title>
+</head>
+<body>
+
+<header>
+<h1>Global Daily News</h1>
+<p>Your Trusted Source for Latest Updates</p>
+</header>
+
+<hr>
+
+<nav>
+<a href="#world">World</a> |
+<a href="#sports">Sports</a> |
+<a href="#entertainment">Entertainment</a> |
+<a href="#contact">Contact</a>
+</nav>
+
+<hr>
+
+<section id="world">
+<h2>World News</h2>
+<p>Today's top headline: Global leaders discuss
+climate change.</p>
+
+<img src="news.jpg" width="300"
+alt="World News">
+<br>
+<a href="https://www.bbc.com">Read more</a>
+</section>
+
+<hr>
+
+<section id="sports">
+<h2>Sports Update</h2>
+<p>Latest sports news and updates.</p>
+
+<iframe width="300" height="200"
+src="https://www.youtube.com/embed/VIDEO_ID">
+</iframe>
+</section>
+
+<hr>
+
+<section id="entertainment">
+<h2>Entertainment Buzz</h2>
+<video width="300" controls>
+<source src="video.mp4" type="video/mp4">
+</video>
+</section>
+
+<hr>
+
+<section>
+<h2>News Podcast</h2>
+<audio controls>
+<source src="audio.mp3" type="audio/mpeg">
+</audio>
+</section>
+
+<hr>
+
+<footer id="contact">
+<h2>Contact Us</h2>
+<p>Email: info@globalnews.com</p>
+<p>&copy; 2026 Global Daily News</p>
+</footer>
+
+</body>
+</html>
