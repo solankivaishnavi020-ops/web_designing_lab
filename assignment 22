@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    
+    <caption>Student marks</caption>
+    
+        <table border="1">
+
+        <thead>
+        <tr>
+            <th>Roll</th>
+            <th>Name</th>
+            <th>Marks</th>
+        </tr>
+        </thead>
+
+        <tbody>
+        <tr>
+            <th>1</th>
+            <th>Aman</th>
+            <th>85</th>
+        </tr>
+
+         <tr>
+            <th>2</th>
+            <th>Riya</th>
+            <th>92</th>
+            </tr>
+            </tbody>
+
+            <tfoot>
+            <tr>
+                <th colspan="2">average</th>
+                <th>88.5</th>
+            </tr>
+        </tfoot>
+
+    </table>
+
+
+</body>
+</html>
