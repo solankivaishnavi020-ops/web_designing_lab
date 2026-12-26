@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>E-commerce Product</title>
+
+<style>
+body {
+    font-family: Arial;
+    background-color: lightgray;
+}
+
+.product {
+    width: 300px;
+    height: 350px;
+    margin: 50px auto;
+    padding: 20px;
+    border: 2px solid black;
+    background-color: white;
+    text-align: center;
+}
+
+h2 {
+    color: blue;
+}
+
+p {
+    color: green;
+    font-size: 18px;
+}
+
+button {
+    background-color: blue;
+    color: white;
+    padding: 10px;
+    border: none;
+}
+</style>
+</head>
+
+<body>
+
+<div class="product">
+
+<h2>Smart Watch</h2>
+
+<img src="watch.jpg"
+width="150" height="150" alt="Watch">
+
+<p>Price: Rs. 1999</p>
+
+<p>High Quality Smart Watch</p>
+
+<button>Add to Cart</button>
+
+</div>
+
+</body>
+</html>
