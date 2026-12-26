@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Navigation Menu</title>
+
+<style>
+header {
+    background-color: black;
+    color: white;
+    padding: 15px;
+    display: block;
+}
+
+nav {
+    background-color: gray;
+    overflow: auto;
+}
+
+nav a {
+    display: inline-block;
+    padding: 15px;
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    background-color: blue;
+}
+
+.left {
+    float: left;
+}
+
+.right {
+    float: right;
+}
+
+.clear {
+    clear: both;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h2>My Website</h2>
+</header>
+
+<nav>
+<a class="left" href="#">Home</a>
+<a class="left" href="#">About</a>
+<a class="left" href="#">Services</a>
+<a class="right" href="#">Contact</a>
+</nav>
+
+<div class="clear"></div>
+
+<h2>Welcome to My Website</h2>
+
+<p>This is a simple navigation menu.</p>
+
+</body>
+</html>
