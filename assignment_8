@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Profile Card</title>
+
+<style>
+body {
+    font-family: Arial;
+    background-color: lightgray;
+}
+
+.container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 50px;
+}
+
+.card {
+    background-color: white;
+    width: 200px;
+    padding: 20px;
+    text-align: center;
+    border: 2px solid black;
+    border-radius: 10px;
+}
+
+h2 {
+    color: blue;
+}
+</style>
+</head>
+
+<body>
+
+<h1 align="center">Student Profiles</h1>
+
+<div class="container">
+
+<div class="card">
+<h2>Vaishnavi</h2>
+<p>B.Tech CSE</p>
+<p>ABES Engineering College</p>
+</div>
+
+<div class="card">
+<h2>Student 2</h2>
+<p>B.Tech CSE</p>
+<p>ABES Engineering College</p>
+</div>
+
+<div class="card">
+<h2>Student 3</h2>
+<p>B.Tech CSE</p>
+<p>ABES Engineering College</p>
+</div>
+
+</div>
+
+</body>
+</html>
