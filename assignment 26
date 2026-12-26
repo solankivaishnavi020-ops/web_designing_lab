@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Select and Buttons</title>
+</head>
+<body>
+
+    <form>
+
+        <label>Course:</label>
+        <select>
+            <option>B.Tech</option>
+            <option>CSE</option>
+            <option>ECE</option>
+            <option>IT</option>
+        </select>
+
+        <br><br>
+
+        <label>Feedback:</label>
+        <br>
+
+        <textarea rows="5" cols="30"
+        placeholder="Write here..."></textarea>
+
+        <br><br>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+        <button type="button"
+        onclick="alert('Hello!')">Click Me</button>
+
+    </form>
+
+</body>
+</html>
