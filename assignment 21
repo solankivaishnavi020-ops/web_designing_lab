@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Accessible Page</title>
+</head>
+<body>
+
+    <a href="#main">Skip to main content</a>
+    <br>
+    <a href="#">Home</a>
+    <a href="#">Help</a>
+
+    <main id="main">
+        <h1>Accessible Page</h1>
+
+        <input type="text" aria-label="Search">
+        <button aria-label="Clear search">X</button>
+
+        <br><br>
+
+        <label for="search">Search:</label>
+        <input type="text" id="search">
+    </main>
+
+</body>
+</html>
